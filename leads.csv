@@ -1,0 +1,61 @@
+lead_id,name,phone,location,father_name,mother_name,college,pipeline,last_handled_by,call_count,last_call_date,last_call_notes
+L0001,Fathima Kumar,+916181590830,Kannur,Mohanan Kumar,Saritha,Govt. Engineering College Thrissur,Referral,Anitha,1,2026-10-24,"Interested, asked to call back next week"
+L0002,Midhun Menon,+919030824628,Kollam,Sasi Menon,Leela,Government Arts College Thiruvananthapuram,Referral,Divya,1,2026-10-06,Asked for course fee details
+L0003,Devika Pillai,+916937865797,Thrissur,Sasi Pillai,Saritha,Govt. Engineering College Thrissur,Referral,Nithin,3,2026-11-10,"Not picked up, tried twice"
+L0004,Aswathy Das,+918911862527,Ernakulam,Mohanan Das,Fathima,Farook College Kozhikode,Walk-in,Nithin,4,2026-12-13,"Not picked up, tried twice"
+L0005,Salma Das,+916147104974,Kochi,Sudhakaran Das,Jameela,Rajagiri College of Engineering,Referral,Sooraj,4,2026-11-04,Said will discuss with parents
+L0006,Sreejith Abraham,+917366712768,Kannur,Thomas Abraham,Usha,Farook College Kozhikode,Walk-in,Anitha,2,2026-12-01,Asked for course fee details
+L0007,Rahul Thomas,+917330792440,Kottayam,Hameed Thomas,Fathima,Rajagiri College of Engineering,Walk-in,Faisal,1,2026-10-26,"Not picked up, tried twice"
+L0008,Deepak Kumar,+919661760313,Thiruvananthapuram,Abdul Kumar,Sindhu,Govt. Engineering College Thrissur,Website Enquiry,Faisal,5,2026-11-28,Asked for course fee details
+L0009,Sanjay Nair,+916396245957,Palakkad,Sudhakaran Nair,Omana,Maharaja's College Ernakulam,Instagram Ads,Sooraj,1,2026-12-04,Asked for course fee details
+L0010,Gokul George,+919280385280,Pathanamthitta,Thomas George,Jameela,Rajagiri College of Engineering,Instagram Ads,Priya,2,2026-12-07,"Not picked up, tried twice"
+L0011,Greeshma Mathew,+917633875004,Thrissur,Hameed Mathew,Bindu,SB College Changanassery,Instagram Ads,Nithin,5,2026-11-15,"Interested, asked to call back next week"
+L0012,Vishnu Joseph,+919353799075,Kannur,Unnikrishnan Joseph,Omana,Rajagiri College of Engineering,College Campaign,Divya,1,2026-12-03,Wanted weekend batch timings
+L0013,Manu Das,+919122202972,Kozhikode,Babu Das,Latha,College of Engineering Trivandrum,Webinar,Divya,5,2026-11-04,Requested brochure on WhatsApp
+L0014,Adil Varma,+919330434839,Kottayam,Prakash Varma,Shobha,College of Engineering Trivandrum,Walk-in,Nithin,3,2026-11-15,Said will discuss with parents
+L0015,Maria Varma,+917880729022,Malappuram,Gopalan Varma,Sindhu,Farook College Kozhikode,Walk-in,Faisal,1,2026-10-19,"Not picked up, tried twice"
+L0016,Devika Menon,+917340187801,Malappuram,Unnikrishnan Menon,Annamma,Maharaja's College Ernakulam,Referral,Faisal,5,2026-11-07,Comparing with another institute
+L0017,Maria Joseph,+918837261675,Kannur,Mohanan Joseph,Remani,Mar Ivanios College,Instagram Ads,Sooraj,1,2026-11-18,Comparing with another institute
+L0018,Sanjay Varma,+918273167232,Kannur,Abdul Varma,Usha,Model Engineering College Thrikkakara,Instagram Ads,Nithin,4,2026-10-14,"Interested, asked to call back next week"
+L0019,Anjali Hameed,+919706589481,Thiruvananthapuram,Mohanan Hameed,Annamma,NSS College Palakkad,Website Enquiry,Priya,1,2026-11-19,Wanted weekend batch timings
+L0020,Anoop George,+919288975140,Thiruvananthapuram,Thomas George,Latha,Mar Ivanios College,Website Enquiry,Nithin,1,2026-10-25,"Interested, asked to call back next week"
+L0021,Rahul George,+916705864920,Kozhikode,Thomas George,Sindhu,Rajagiri College of Engineering,Facebook Ads,Nithin,2,2026-12-04,Requested brochure on WhatsApp
+L0022,Maria Mathew,+918782450400,Kottayam,Unnikrishnan Mathew,Omana,Model Engineering College Thrikkakara,College Campaign,Sooraj,1,2026-10-15,Requested brochure on WhatsApp
+L0023,Anna Kumar,+918335326502,Ernakulam,Thomas Kumar,Usha,Rajagiri College of Engineering,Website Enquiry,Sooraj,1,2026-12-09,Requested brochure on WhatsApp
+L0024,Maria Abraham,+917407224704,Kottayam,Abdul Abraham,Saritha,College of Engineering Trivandrum,Instagram Ads,Priya,3,2026-11-06,Wanted weekend batch timings
+L0025,Arun Hameed,+919174833801,Kozhikode,Ravi Hameed,Sindhu,St. Thomas College Thrissur,Website Enquiry,Nithin,2,2026-12-07,Wanted weekend batch timings
+L0026,Rahul Varma,+919572492086,Kottayam,Suresh Varma,Saritha,Govt. Engineering College Thrissur,Website Enquiry,Sooraj,1,2026-10-12,Asked for course fee details
+L0027,Devika Kumar,+919800837407,Kottayam,Mohanan Kumar,Geetha,SB College Changanassery,Walk-in,Anitha,1,2026-10-15,Wanted weekend batch timings
+L0028,Jithin Joseph,+917377617409,Malappuram,Babu Joseph,Fathima,NSS College Palakkad,Walk-in,Divya,2,2026-12-09,Requested brochure on WhatsApp
+L0029,Lakshmi Varma,+916707413748,Palakkad,Sudhakaran Varma,Leela,Amrita Vishwa Vidyapeetham Kollam,Facebook Ads,Nithin,2,2026-10-20,"Interested, asked to call back next week"
+L0030,Anjali Abraham,+919187463319,Pathanamthitta,Thomas Abraham,Jameela,Rajagiri College of Engineering,Referral,Divya,1,2026-11-30,"Not picked up, tried twice"
+L0031,Devika Rahman,+917776020776,Kannur,Hameed Rahman,Radha,Farook College Kozhikode,Website Enquiry,Nithin,2,2026-11-30,"Interested, asked to call back next week"
+L0032,Aswathy Kumar,+916304451669,Kannur,Thomas Kumar,Sindhu,NSS College Palakkad,Website Enquiry,Sooraj,1,2026-11-02,Comparing with another institute
+L0033,Fathima Joseph,+918685356068,Kochi,Prakash Joseph,Bindu,Government Arts College Thiruvananthapuram,Webinar,Priya,2,2026-12-08,Requested brochure on WhatsApp
+L0034,Anna Menon,+917276544446,Palakkad,Ravi Menon,Leela,Rajagiri College of Engineering,Walk-in,Priya,2,2026-11-10,"Interested, asked to call back next week"
+L0035,Adil Panicker,+917757628331,Kottayam,Mohanan Panicker,Fathima,Model Engineering College Thrikkakara,Instagram Ads,Nithin,1,2026-11-05,Comparing with another institute
+L0036,Arun Krishnan,+919683645074,Ernakulam,Unnikrishnan Krishnan,Geetha,NSS College Palakkad,Facebook Ads,Anitha,3,2026-12-02,Said will discuss with parents
+L0037,Remya Abraham,+916206797016,Thrissur,Gopalan Abraham,Saritha,Rajagiri College of Engineering,Facebook Ads,Faisal,5,2026-10-22,Requested brochure on WhatsApp
+L0038,Deepak Pillai,+916023904248,Thiruvananthapuram,Mohanan Pillai,Mary,Amrita Vishwa Vidyapeetham Kollam,Referral,Priya,4,2026-12-04,Said will discuss with parents
+L0039,Greeshma Nair,+916847453783,Kannur,Varghese Nair,Sindhu,College of Engineering Trivandrum,Facebook Ads,Anitha,2,2026-12-15,Requested brochure on WhatsApp
+L0040,Athira George,+917653705656,Kollam,Mohanan George,Remani,Maharaja's College Ernakulam,Facebook Ads,Nithin,2,2026-12-18,Comparing with another institute
+L0041,Midhun Das,+917441979237,Malappuram,Babu Das,Radha,College of Engineering Trivandrum,Facebook Ads,Sooraj,4,2026-12-11,"Not picked up, tried twice"
+L0042,Anoop Menon,+916267511253,Pathanamthitta,Sudhakaran Menon,Sindhu,NSS College Palakkad,Walk-in,Divya,1,2026-10-12,Said will discuss with parents
+L0043,Aswathy Das,+917101415618,Alappuzha,Varghese Das,Usha,Govt. Engineering College Thrissur,Website Enquiry,Divya,2,2026-10-31,Said will discuss with parents
+L0044,Sanjay Das,+917557063606,Thiruvananthapuram,Rajan Das,Annamma,Model Engineering College Thrikkakara,Walk-in,Sooraj,1,2026-10-20,"Not picked up, tried twice"
+L0045,Gayathri George,+918904544091,Thiruvananthapuram,Joseph George,Bindu,St. Thomas College Thrissur,Webinar,Nithin,1,2026-11-19,Said will discuss with parents
+L0046,Fathima Panicker,+917042935575,Thrissur,Ravi Panicker,Mini,Model Engineering College Thrikkakara,College Campaign,Sooraj,1,2026-10-14,Requested brochure on WhatsApp
+L0047,Fahad Hameed,+917611491316,Kozhikode,Ramesh Hameed,Shobha,St. Thomas College Thrissur,College Campaign,Faisal,5,2026-10-22,Requested brochure on WhatsApp
+L0048,Irfan Kurup,+918449454437,Thrissur,Ramesh Kurup,Shobha,NSS College Palakkad,Referral,Priya,2,2026-11-25,Wanted weekend batch timings
+L0049,Manu George,+917883170107,Alappuzha,Rajan George,Mary,Model Engineering College Thrikkakara,Website Enquiry,Sooraj,2,2026-10-22,Asked for course fee details
+L0050,Rahul Rahman,+917794019953,Alappuzha,Babu Rahman,Sindhu,Model Engineering College Thrikkakara,Instagram Ads,Sooraj,1,2026-11-01,"Not picked up, tried twice"
+L0051,Arun Hameed,+919529413078,Kannur,Gopalan Hameed,Radha,Mar Ivanios College,Referral,Priya,5,2026-12-10,Requested brochure on WhatsApp
+L0052,Nikhil Kumar,+918644604956,Alappuzha,Unnikrishnan Kumar,Radha,SB College Changanassery,College Campaign,Priya,4,2026-12-16,"Interested, asked to call back next week"
+L0053,Sneha Krishnan,+916169572200,Thiruvananthapuram,Hameed Krishnan,Mini,Rajagiri College of Engineering,Instagram Ads,Nithin,1,2026-10-29,Asked for course fee details
+L0054,Rahul Kurup,+919734207509,Pathanamthitta,Sasi Kurup,Saritha,Government Arts College Thiruvananthapuram,College Campaign,Faisal,4,2026-12-07,Comparing with another institute
+L0055,Fahad Thomas,+917068265123,Kottayam,Rajan Thomas,Fathima,Govt. Engineering College Thrissur,College Campaign,Faisal,2,2026-12-13,Said will discuss with parents
+L0056,Remya Abraham,+917665787200,Thrissur,Sudhakaran Abraham,Bindu,Rajagiri College of Engineering,Webinar,Anitha,5,2026-10-20,Said will discuss with parents
+L0057,Rahul Varma,+918651788002,Pathanamthitta,Mohanan Varma,Sindhu,Amrita Vishwa Vidyapeetham Kollam,College Campaign,Divya,1,2026-11-08,Comparing with another institute
+L0058,Arun Pillai,+916327423159,Alappuzha,Thomas Pillai,Bindu,Rajagiri College of Engineering,Instagram Ads,Faisal,2,2026-11-28,Said will discuss with parents
+L0059,Joel George,+917550326245,Kollam,Gopalan George,Sindhu,Mar Ivanios College,Webinar,Nithin,4,2026-11-27,Comparing with another institute
+L0060,Riya Kurup,+918865465925,Palakkad,Ramesh Kurup,Mini,Government Arts College Thiruvananthapuram,Walk-in,Sooraj,3,2026-12-08,Wanted weekend batch timings
